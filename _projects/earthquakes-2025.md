@@ -3,8 +3,16 @@ name: Where the Ground Shook in 2025
 tools: [Python, Altair, Vega-Lite]
 image: assets/pngs/earthquakes_2025.png
 description: An interactive look at all 8,559 earthquakes of magnitude 4.5 or larger recorded around the world in 2025.
+custom_js:
+  - vega.min
+  - vega-lite.min
+  - vega-embed.min
+  - justcharts
 ---
 
+<!-- The charts were saved by Altair 5 (Vega-Lite 5.8 specs), newer than the template's bundled
+     vega-lite 5.1.0, so they are drawn with these current versions. The custom_js files load
+     after the page content and do not affect these charts. -->
 <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
 <script src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
 <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
